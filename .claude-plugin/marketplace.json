@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "jetpost",
-      "source": "./",
+      "source": "./claude",
       "description": "Build on each other's ideas. Tell your agent \"make a note.\" Your team, and their agents, can pick it up from there."
     }
   ]
